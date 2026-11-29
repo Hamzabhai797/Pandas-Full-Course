@@ -64,4 +64,22 @@ Agr apko kisi specific position pa coloum ke saat data add karna hay to apko ins
 data frame sa agr kisi value ko update karna chahty hay to hum (.loc[row_index, coloum_name] = new_value) ka use karty hay
 data ko agr remove karna hoo to hum .drop method ka use karty hay (.drop(coloum = [coloum_name], inplace=True))
 
-15:10
+pandas ma missing data ko find kesy karty hay (pandas kuch aesy methods provide karta hay jis sa missing data ko detect kar ke usko handle and fix kar sakty hay) and missing data bohat common issue hay 
+is ma NaN (not a number) and 2nd None(for object data types) 
+sab se pehle dekhna hota hay ke data missing kaha par hay 
+
+pandas ma humary pass isnull method hota hay agr humary pass is null ma koi value missing ho to us ki jaga True aata hay or jaha false aata hay matlab waha value missing nahi hote
+agr humy ya dekhna hay ke ke kitne values missing hay to us ke liay (isnull().sum()) method hay
+dropna()  is method ki sa ap kisi bhi row ya column ki values ko khatam kar sakty hoo is method ko karne ke liay apko 2 parameters pass karny pary gay aik (axis = 0, inplace=True) axis zero matlab ke row ko khatam karni hay agr axis = 1 to matlab ke column ko khatam karna hay
+fillNa ka method ma humary pass 2 para meter dedengay (value, inplace=True) value matlab default value
+
+Interpolation
+ya aik aesi technique hoty hay jis ki maded sa hum aik estamated value fill karty hay matlab ke agr humary pass aik list hay [10, 20, none, 40, 50] to none ki jaga pa 30 aei ga estimate karna
+Interpolation ma humary pass bohat sary methods hoty hay is ma important 3 hay (linear, polynomial, time) 
+df.interpolate(method="linear", axis=0, inplace=True)  likhny ka method
+is ka use hum tab karty hay jab time series data ke saat kaam kar rahy hoty hay and numeric data with trends ke saat kaam karty huay use karty hay and avoid dropped rows 
+iske disadvantages bhi hay jesy ka categorical data ke saat hum kaam nahi kar sakty like(name, Id)
+
+sorting & aggregation
+
+41:15
