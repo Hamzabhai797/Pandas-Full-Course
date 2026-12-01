@@ -81,5 +81,16 @@ is ka use hum tab karty hay jab time series data ke saat kaam kar rahy hoty hay 
 iske disadvantages bhi hay jesy ka categorical data ke saat hum kaam nahi kar sakty like(name, Id)
 
 sorting & aggregation
+aggregation humary pass kaha use hota hay (sum, mean, value count karna) in sari jagu pa involved hota hay
+common aggregation (sum(), mean(), count(), min(), max(), std())
 
-41:15
+what is grouping in pandas
+grouping ka matlab hay ke ap data ko split kar sakty hoo small small group ma
+
+Merging & joining
+Merging matlab 2 ya 2 sa zyada dataframe ko combine karna
+is ka likhny ka method (pd.merge(df1, df2, on="column Name", how="type of join"))
+
+pandas ma humary pass concetenation method hota hay 
+is ka matlab hay ke vertically ya horizontally kaam karsakty hay row wise
+50:50
